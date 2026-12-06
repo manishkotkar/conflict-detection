@@ -1,0 +1,15 @@
+{
+  "pair_id": "kotkar-pair3",
+  "strategy": "few_shot",
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "timestamp": "2026-12-06T22:05:50+00:00",
+  "valid": true,
+  "errors": [],
+  "output": {
+    "conflicting_claim": "Using generative AI coding tools reduces the time required for software developers to complete programming tasks.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Both studies run controlled experiments measuring how AI coding assistants affect developer task completion time, yet they report findings in opposite directions. Paper A finds that developers using GitHub Copilot on a JavaScript HTTP server task finish 55.8% faster than the control group. In contrast, Paper B conducts a randomized controlled trial with experienced open-source developers working on mature projects and finds that using early-2025 AI tools increases completion time by 19%."
+  },
+  "raw_response": "{\"conflicting_claim\": \"Using generative AI coding tools reduces the time required for software developers to complete programming tasks.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Both studies run controlled experiments measuring how AI coding assistants affect developer task completion time, yet they report findings in opposite directions. Paper A finds that developers using GitHub Copilot on a JavaScript HTTP server task finish 55.8% faster than the control group. In contrast, Paper B conducts a randomized controlled trial with experienced open-source developers working on mature projects and finds that using early-2025 AI tools increases completion time by 19%.\"}"
+}

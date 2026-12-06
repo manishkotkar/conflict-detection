@@ -1,0 +1,15 @@
+{
+  "pair_id": "kotkar-pair2",
+  "strategy": "few_shot",
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "timestamp": "2026-12-06T22:05:14+00:00",
+  "valid": true,
+  "errors": [],
+  "output": {
+    "conflicting_claim": "Programming language choice has a statistically significant, modest association with software defects across GitHub projects.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A reports that language design and eleven specific programming languages have a statistically significant, albeit modest, effect on software quality and defects in GitHub projects. Paper B attempts to reproduce Paper A and finds that an experimental repetition is only partially successful, while an independent reanalysis uncovers data and statistical modeling flaws. As a result, Paper B concludes that only four languages show a statistically significant association with defects, with exceedingly small effect sizes."
+  },
+  "raw_response": "{\"conflicting_claim\": \"Programming language choice has a statistically significant, modest association with software defects across GitHub projects.\",\n  \"conflict_type\": \"replication_failure\",\n  \"explanation\": \"Paper A reports that language design and eleven specific programming languages have a statistically significant, albeit modest, effect on software quality and defects in GitHub projects. Paper B attempts to reproduce Paper A and finds that an experimental repetition is only partially successful, while an independent reanalysis uncovers data and statistical modeling flaws. As a result, Paper B concludes that only four languages show a statistically significant association with defects, with exceedingly small effect sizes.\"}"
+}

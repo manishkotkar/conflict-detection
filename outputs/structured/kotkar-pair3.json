@@ -1,0 +1,37 @@
+{
+  "pair_id": "kotkar-pair3",
+  "strategy": "structured",
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "timestamp": "2026-12-06T22:06:32+00:00",
+  "valid": true,
+  "errors": [],
+  "output": {
+    "analysis": {
+      "paper_a": {
+        "research_question": "How does access to GitHub Copilot, an AI pair programmer, affect software developer productivity?",
+        "data_or_population": "Recruited software developers asked to implement an HTTP server in JavaScript.",
+        "method": "Controlled experiment comparing a treatment group given access to GitHub Copilot with a control group without access.",
+        "outcome_measure": "Task completion speed (time to implement the HTTP server as quickly as possible).",
+        "main_finding": "Developers with access to GitHub Copilot completed the task 55.8% faster than the control group."
+      },
+      "paper_b": {
+        "research_question": "How do early-2025 AI tools affect the productivity of experienced open-source developers working on mature projects?",
+        "data_or_population": "16 experienced open-source developers with moderate AI experience completing 246 tasks in mature projects on which they have an average of 5 years of prior experience.",
+        "method": "Randomized controlled trial randomly assigning each task to allow or disallow early-2025 AI tools (primarily Cursor Pro and Claude 3.5/3.7 Sonnet).",
+        "outcome_measure": "Task completion time.",
+        "main_finding": "Allowing early-2025 AI tools increased task completion time by 19%, slowing developers down."
+      },
+      "same_question": false,
+      "key_differences": [
+        "Population and domain familiarity: Paper A studies recruited software developers generally, whereas Paper B studies experienced open-source developers working on projects where they average 5 years of prior experience.",
+        "Task setting and complexity: Paper A evaluates a single standardized task (implementing an HTTP server in JavaScript), whereas Paper B evaluates 246 real-world tasks in mature open-source projects with existing size and quality standards.",
+        "AI tools and time period: Paper A evaluates GitHub Copilot (2023), whereas Paper B evaluates early-2025 AI tools, primarily Cursor Pro and Claude 3.5/3.7 Sonnet."
+      ]
+    },
+    "conflicting_claim": "AI coding tools substantially increase developer productivity by reducing task completion time.",
+    "conflict_type": "definition_scope_mismatch",
+    "explanation": "Although both papers use randomized controlled experiments measuring task completion time, they evaluate AI coding tools under markedly different populations and task conditions. Paper A measures a standalone greenfield task (building a JavaScript HTTP server) with recruited developers using GitHub Copilot and finds a 55.8% speedup, whereas Paper B measures real-world tasks performed by veteran maintainers in mature open-source repositories using early-2025 tools and finds a 19% slowdown. Because project size, quality standards, developer familiarity with the codebase, and the tools themselves differ across the two studies, the opposing results reflect different scopes and conditions rather than a direct contradiction under identical circumstances."
+  },
+  "raw_response": "{\n  \"analysis\": {\n    \"paper_a\": {\n      \"research_question\": \"How does access to GitHub Copilot, an AI pair programmer, affect software developer productivity?\",\n      \"data_or_population\": \"Recruited software developers asked to implement an HTTP server in JavaScript.\",\n      \"method\": \"Controlled experiment comparing a treatment group given access to GitHub Copilot with a control group without access.\",\n      \"outcome_measure\": \"Task completion speed (time to implement the HTTP server as quickly as possible).\",\n      \"main_finding\": \"Developers with access to GitHub Copilot completed the task 55.8% faster than the control group.\"\n    },\n    \"paper_b\": {\n      \"research_question\": \"How do early-2025 AI tools affect the productivity of experienced open-source developers working on mature projects?\",\n      \"data_or_population\": \"16 experienced open-source developers with moderate AI experience completing 246 tasks in mature projects on which they have an average of 5 years of prior experience.\",\n      \"method\": \"Randomized controlled trial randomly assigning each task to allow or disallow early-2025 AI tools (primarily Cursor Pro and Claude 3.5/3.7 Sonnet).\",\n      \"outcome_measure\": \"Task completion time.\",\n      \"main_finding\": \"Allowing early-2025 AI tools increased task completion time by 19%, slowing developers down.\"\n    },\n    \"same_question\": false,\n    \"key_differences\": [\n      \"Population and domain familiarity: Paper A studies recruited software developers generally, whereas Paper B studies experienced open-source developers working on projects where they average 5 years of prior experience.\",\n      \"Task setting and complexity: Paper A evaluates a single standardized task (implementing an HTTP server in JavaScript), whereas Paper B evaluates 246 real-world tasks in mature open-source projects with existing size and quality standards.\",\n      \"AI tools and time period: Paper A evaluates GitHub Copilot (2023), whereas Paper B evaluates early-2025 AI tools, primarily Cursor Pro and Claude 3.5/3.7 Sonnet.\"\n    ]\n  },\n  \"conflicting_claim\": \"AI coding tools substantially increase developer productivity by reducing task completion time.\",\n  \"conflict_type\": \"definition_scope_mismatch\",\n  \"explanation\": \"Although both papers use randomized controlled experiments measuring task completion time, they evaluate AI coding tools under markedly different populations and task conditions. Paper A measures a standalone greenfield task (building a JavaScript HTTP server) with recruited developers using GitHub Copilot and finds a 55.8% speedup, whereas Paper B measures real-world tasks performed by veteran maintainers in mature open-source repositories using early-2025 tools and finds a 19% slowdown. Because project size, quality standards, developer familiarity with the codebase, and the tools themselves differ across the two studies, the opposing results reflect different scopes and conditions rather than a direct contradiction under identical circumstances.\"\n}"
+}

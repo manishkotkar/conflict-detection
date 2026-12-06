@@ -1,0 +1,25 @@
+Paper A
+Title: {title_a} ({year_a})
+Text:
+{text_a}
+
+Paper B
+Title: {title_b} ({year_b})
+Text:
+{text_b}
+
+Before classifying, compare the two papers field by field. Only use what the texts state; write "not stated" otherwise.
+Then decide: if both papers measure the same quantity under the same conditions and report opposing results, the conflict is
+contradictory_results or replication_failure. If the populations, data, fault types, metrics or conditions differ, check whether
+those differences explain the disagreement (definition_scope_mismatch or methodological_disagreement).
+
+Return JSON with exactly these keys, in this order:
+{{"analysis": {{
+    "paper_a": {{"research_question": "", "data_or_population": "", "method": "", "outcome_measure": "", "main_finding": ""}},
+    "paper_b": {{"research_question": "", "data_or_population": "", "method": "", "outcome_measure": "", "main_finding": ""}},
+    "same_question": true,
+    "key_differences": ["<difference in setup, data, measure or conditions>"]
+  }},
+  "conflicting_claim": "<the main claim on which the papers disagree, one sentence>",
+  "conflict_type": "<one of the six categories>",
+  "explanation": "<two to four sentences explaining the disagreement>"}}

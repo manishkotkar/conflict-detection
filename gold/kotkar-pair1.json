@@ -1,0 +1,26 @@
+{
+  "pair_id": "kotkar-pair1",
+  "domain": "software engineering (software testing)",
+  "paper_a": {
+    "title": "Coverage Is Not Strongly Correlated with Test Suite Effectiveness",
+    "authors": "Laura Inozemtseva, Reid Holmes",
+    "year": 2014,
+    "venue": "ICSE 2014",
+    "doi_or_url": "https://doi.org/10.1145/2568225.2568271",
+    "pdf": "https://cs.ubc.ca/~rtholmes/papers/icse_2014_inozemtseva.pdf"
+  },
+  "paper_b": {
+    "title": "Code Coverage and Test Suite Effectiveness: Empirical Study with Real Bugs in Large Systems",
+    "authors": "Pavneet Singh Kochhar, Ferdian Thung, David Lo",
+    "year": 2015,
+    "venue": "SANER 2015",
+    "doi_or_url": "https://ink.library.smu.edu.sg/sis_research/2974",
+    "pdf": "https://core.ac.uk/download/35456385.pdf"
+  },
+  "conflicting_claim": "Code coverage of a test suite is (or is not) strongly correlated with the suite's fault-detection effectiveness.",
+  "conflict_type": "definition_scope_mismatch",
+  "acceptable_alternative_types": ["methodological_disagreement"],
+  "evidence_a": "Section 3: 31,000 suites drawn from five large Java systems (Apache POI, Closure, HSQLDB, JFreeChart, Joda Time); effectiveness = share of PIT mutants killed; coverage via CodeCover. Section 4.2, Tables 3-4: with suite size ignored, coverage-effectiveness Kendall tau is mostly high (non-normalized roughly 0.79-0.95). Section 4.3, Figure 3: once suite size is held fixed, correlation drops to low/moderate (Joda Time normalized near zero). Section 4.1, Figure 2: suite size itself correlates moderately to very highly with effectiveness.",
+  "evidence_b": "Section III: suites are Randoop-generated and subsampled (0.2%-10% plus full suite), so size and coverage rise together; effectiveness = whether a suite kills real bugs (67 HTTPClient, 92 Rhino) taken from manually classified issue reports. Section IV.B (RQ2), Table V: point-biserial correlation between coverage and bug kill is moderate for HTTPClient (statement 0.57, branch 0.60) and strong for Rhino (statement 0.77, branch 0.74). No control for suite size.",
+  "explanation": "Paper A's headline claim is about coverage once suite size is controlled, measured with mutants; Paper B reports a moderate-to-strong correlation using real bugs without controlling for size. Paper B's result is close to Paper A's own size-ignored result (Tables 3-4), so the papers mostly answer different questions. The disagreement comes from different fault types (mutants vs. real bugs), different suite construction, and whether suite size is held fixed, not from opposing measurements of the same quantity."
+}

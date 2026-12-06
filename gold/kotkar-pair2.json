@@ -1,0 +1,26 @@
+{
+  "pair_id": "kotkar-pair2",
+  "domain": "software engineering (mining software repositories)",
+  "paper_a": {
+    "title": "A Large Scale Study of Programming Languages and Code Quality in Github",
+    "authors": "Baishakhi Ray, Daryl Posnett, Vladimir Filkov, Premkumar Devanbu",
+    "year": 2014,
+    "venue": "FSE 2014 (extended in CACM 2017)",
+    "doi_or_url": "https://doi.org/10.1145/2635868.2635922",
+    "pdf": "https://web.cs.ucdavis.edu/~filkov/papers/lang_github.pdf"
+  },
+  "paper_b": {
+    "title": "On the Impact of Programming Languages on Code Quality: A Reproduction Study",
+    "authors": "Emery D. Berger, Celeste Hollenbeck, Petr Maj, Olga Vitek, Jan Vitek",
+    "year": 2019,
+    "venue": "ACM TOPLAS 2019",
+    "doi_or_url": "https://doi.org/10.1145/3340571",
+    "pdf": "https://arxiv.org/pdf/1901.10220"
+  },
+  "conflicting_claim": "The choice of programming language has a statistically significant association with the number of defects in GitHub projects (some languages are more defect-prone than others).",
+  "conflict_type": "replication_failure",
+  "acceptable_alternative_types": ["methodological_disagreement"],
+  "evidence_a": "Section 2: 729 GitHub projects in 17 languages; defect-fixing commits identified by keyword search on commit messages. Section 3, RQ1, Table 6: negative binomial regression finds C, C++, JavaScript, Objective-C, PHP and Python associated with more defect commits and Clojure, Haskell, Ruby, Scala and TypeScript with fewer; the authors describe the effects as small (C++ coefficient 0.23).",
+  "evidence_b": "Section 3 (repetition), Tables 2, 4, 5: only 10 of the 11 RQ1 languages are significant, RQ3-RQ4 cannot be repeated. Section 4 (reanalysis), Table 6: 27,450 duplicated commits (1.86%); manual review of 400 commits gives a 36% false-positive and 11% false-negative rate for bug labels; after cleaning, multiple-testing correction and bootstrapping, 7 of 11 language claims are invalidated and only four languages remain significant, with very small effect sizes (C++ falls from 0.23 to 0.16).",
+  "explanation": "Paper A reports significant associations between eleven languages and defect counts. Paper B repeats and reanalyzes the same data and finds that most of these associations do not survive: duplicated commits, a high bug-labeling error rate and missing multiple-testing correction inflated the original results. After correction only four languages remain significant and the effects are close to zero, so the original claim fails to replicate."
+}

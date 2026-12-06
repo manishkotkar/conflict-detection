@@ -1,0 +1,26 @@
+{
+  "pair_id": "kotkar-pair3",
+  "domain": "software engineering (AI-assisted programming, human studies)",
+  "paper_a": {
+    "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
+    "authors": "Sida Peng, Eirini Kalliamvakou, Peter Cihon, Mert Demirer",
+    "year": 2023,
+    "venue": "arXiv preprint",
+    "doi_or_url": "https://arxiv.org/abs/2302.06590",
+    "pdf": "https://arxiv.org/pdf/2302.06590"
+  },
+  "paper_b": {
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "authors": "Joel Becker, Nate Rush, Elizabeth Barnes, David Rein",
+    "year": 2025,
+    "venue": "arXiv preprint (METR)",
+    "doi_or_url": "https://arxiv.org/abs/2507.09089",
+    "pdf": "https://arxiv.org/pdf/2507.09089"
+  },
+  "conflicting_claim": "Giving developers AI coding assistants makes them complete programming tasks faster.",
+  "conflict_type": "contradictory_results",
+  "acceptable_alternative_types": ["definition_scope_mismatch"],
+  "evidence_a": "Study Design: 95 freelance programmers recruited on Upwork, randomized to Copilot (45) or control (50); one task, implementing an HTTP server in JavaScript, timed from repo creation to first commit passing all 12 tests. Results, Figure 6: treated group finished in 71.17 vs. 160.89 minutes, 55.8% faster (p = 0.0017, 95% CI 21%-89%). Table 1: less experienced developers benefited more.",
+  "evidence_b": "Section 2: RCT with 16 experienced open-source developers completing 246 real issues in their own mature repositories (avg. 5 years of experience on them), each issue randomly assigned to allow or disallow AI (mainly Cursor Pro with Claude 3.5/3.7 Sonnet). Section 3, Figure 1: allowing AI increased completion time by 19%, while developers forecast a 24% speedup. Section 1.1 and Appendix C.1.2-C.1.3 contrast the result with Peng et al. and attribute the gap to repository familiarity and large, mature codebases versus greenfield tasks.",
+  "explanation": "Both papers run randomized experiments on whether AI assistance speeds up developers, and they find effects in opposite directions: 55.8% faster in Paper A, 19% slower in Paper B. The settings differ: Paper A uses a small greenfield task and freelancers, many with less experience, while Paper B uses experienced maintainers working on real issues in large repositories they know well. The results conflict directly, but Paper B itself attributes much of the gap to these differences in task and population."
+}

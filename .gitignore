@@ -1,0 +1,5 @@
+data/pdfs/
+.env
+__pycache__/
+.venv/
+outputs/rendered_prompts/

@@ -1,0 +1,14 @@
+Paper A
+Title: {title_a} ({year_a})
+Text:
+{text_a}
+
+Paper B
+Title: {title_b} ({year_b})
+Text:
+{text_b}
+
+Return JSON with exactly these keys:
+{{"conflicting_claim": "<the main claim on which the papers disagree, one sentence>",
+  "conflict_type": "<one of the six categories>",
+  "explanation": "<two to four sentences explaining the disagreement>"}}

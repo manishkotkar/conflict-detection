@@ -1,0 +1,15 @@
+{
+  "pair_id": "kotkar-pair2",
+  "strategy": "zero_shot",
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "timestamp": "2026-12-06T22:02:37+00:00",
+  "valid": true,
+  "errors": [],
+  "output": {
+    "conflicting_claim": "Paper A claims that programming language design has a statistically significant, modest effect on software quality across multiple languages, whereas Paper B concludes that most of these associations cannot be reproduced and are undermined by flaws in the original analysis.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A reports a significant association between eleven programming languages and software quality in GitHub projects, highlighting advantages for strong, static, and functional languages. In an explicit reproduction and independent reanalysis of Paper A, Paper B finds that experimental repetition is only partially successful and uncovers data and modeling flaws. Consequently, Paper B shows that only four languages retain a statistically significant association with defects, with an exceedingly small effect size, failing to uphold the original conclusions."
+  },
+  "raw_response": "{\n  \"conflicting_claim\": \"Paper A claims that programming language design has a statistically significant, modest effect on software quality across multiple languages, whereas Paper B concludes that most of these associations cannot be reproduced and are undermined by flaws in the original analysis.\",\n  \"conflict_type\": \"replication_failure\",\n  \"explanation\": \"Paper A reports a significant association between eleven programming languages and software quality in GitHub projects, highlighting advantages for strong, static, and functional languages. In an explicit reproduction and independent reanalysis of Paper A, Paper B finds that experimental repetition is only partially successful and uncovers data and modeling flaws. Consequently, Paper B shows that only four languages retain a statistically significant association with defects, with an exceedingly small effect size, failing to uphold the original conclusions.\"\n}"
+}

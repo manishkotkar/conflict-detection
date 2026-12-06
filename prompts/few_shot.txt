@@ -1,0 +1,31 @@
+Here is a worked example from a different research area, followed by the pair you must analyze.
+
+### Example
+Paper A
+Title: Emergent Abilities of Large Language Models (2022)
+Text: The paper reports that on several few-shot tasks (arithmetic, transliteration, multi-task QA), model performance stays near random for smaller models and then jumps sharply above random once models pass a certain scale. The authors call these abilities emergent and argue they cannot be predicted by extrapolating from smaller models.
+
+Paper B
+Title: Are Emergent Abilities of Large Language Models a Mirage? (2023)
+Text: The paper argues that apparent emergent abilities come from the researcher's choice of metric. Using the same model families, it shows that nonlinear or discontinuous metrics such as exact-match accuracy produce sharp jumps, while continuous metrics such as token edit distance show smooth, predictable improvement with scale. A meta-analysis of BIG-Bench finds that two discontinuous metrics account for most claimed emergent abilities.
+
+Answer:
+{{"conflicting_claim": "Large language models acquire abilities that appear sharply and unpredictably once they pass a certain scale.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A interprets sharp jumps in task performance with scale as a real property of large models. Paper B evaluates the same model families and shows that the jumps appear only under discontinuous metrics; continuous metrics show smooth improvement. The models' outputs are not in dispute: the disagreement is about whether the evaluation method creates the effect."}}
+
+### Pair to analyze
+Paper A
+Title: {title_a} ({year_a})
+Text:
+{text_a}
+
+Paper B
+Title: {title_b} ({year_b})
+Text:
+{text_b}
+
+Return JSON with exactly these keys:
+{{"conflicting_claim": "<the main claim on which the papers disagree, one sentence>",
+  "conflict_type": "<one of the six categories>",
+  "explanation": "<two to four sentences explaining the disagreement>"}}

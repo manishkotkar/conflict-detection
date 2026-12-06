@@ -1,0 +1,37 @@
+{
+  "pair_id": "kotkar-pair1",
+  "strategy": "structured",
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "timestamp": "2026-12-06T22:06:02+00:00",
+  "valid": true,
+  "errors": [],
+  "output": {
+    "analysis": {
+      "paper_a": {
+        "research_question": "What is the relationship between test suite size, code coverage, and test suite fault detection effectiveness in large Java programs?",
+        "data_or_population": "31,000 test suites generated for five large Java systems of up to 724,000 lines of source code",
+        "method": "Measured statement, decision, and modified condition coverage while controlling for the number of test cases in the suite, and used mutation testing to evaluate effectiveness",
+        "outcome_measure": "Correlation between code coverage and fault detection effectiveness measured via mutation testing",
+        "main_finding": "There is a low to moderate correlation between coverage and effectiveness when controlling for test suite size, and coverage is not a good indicator of test suite effectiveness."
+      },
+      "paper_b": {
+        "research_question": "What is the relationship between code coverage and test suite effectiveness in killing real bugs in large software systems?",
+        "data_or_population": "67 real bugs from Apache HTTPClient and 92 real bugs from Mozilla Rhino",
+        "method": "Used Randoop to generate test suites with varying levels of coverage, measured statement and branch coverage, and tested whether suites killed real bugs",
+        "outcome_measure": "Correlation between code coverage and real-bug kill effectiveness",
+        "main_finding": "There is a statistically significant correlation between code coverage and bug kill effectiveness, which is moderate for HTTPClient and strong for Rhino."
+      },
+      "same_question": true,
+      "key_differences": [
+        "Paper A evaluates effectiveness using mutation testing, whereas Paper B evaluates effectiveness using real bugs and notes that mutants do not necessarily represent real bugs.",
+        "Paper A controls for the confounding influence of test suite size (number of test cases), whereas Paper B does not mention controlling for test suite size.",
+        "Paper A examines five Java systems with statement, decision, and modified condition coverage, whereas Paper B uses Randoop on two systems (Apache HTTPClient and Mozilla Rhino) with statement and branch coverage."
+      ]
+    },
+    "conflicting_claim": "The papers disagree on how strongly code coverage correlates with test suite fault-detection effectiveness and whether coverage is a good indicator of test suite effectiveness.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Both papers study the correlation between code coverage and test suite effectiveness in large systems, but they use substantially different experimental setups and fault models. Paper A measures effectiveness using mutation testing and controls for test suite size, finding only a low to moderate correlation and concluding coverage is a poor indicator of effectiveness. In contrast, Paper B explicitly rejects mutants in favor of real bugs, uses Randoop-generated suites across two systems without controlling for test suite size, and finds moderate to strong statistically significant correlations."
+  },
+  "raw_response": "{\"analysis\": {\"paper_a\": {\"research_question\": \"What is the relationship between test suite size, code coverage, and test suite fault detection effectiveness in large Java programs?\", \"data_or_population\": \"31,000 test suites generated for five large Java systems of up to 724,000 lines of source code\", \"method\": \"Measured statement, decision, and modified condition coverage while controlling for the number of test cases in the suite, and used mutation testing to evaluate effectiveness\", \"outcome_measure\": \"Correlation between code coverage and fault detection effectiveness measured via mutation testing\", \"main_finding\": \"There is a low to moderate correlation between coverage and effectiveness when controlling for test suite size, and coverage is not a good indicator of test suite effectiveness.\"}, \"paper_b\": {\"research_question\": \"What is the relationship between code coverage and test suite effectiveness in killing real bugs in large software systems?\", \"data_or_population\": \"67 real bugs from Apache HTTPClient and 92 real bugs from Mozilla Rhino\", \"method\": \"Used Randoop to generate test suites with varying levels of coverage, measured statement and branch coverage, and tested whether suites killed real bugs\", \"outcome_measure\": \"Correlation between code coverage and real-bug kill effectiveness\", \"main_finding\": \"There is a statistically significant correlation between code coverage and bug kill effectiveness, which is moderate for HTTPClient and strong for Rhino.\"}, \"same_question\": true, \"key_differences\": [\"Paper A evaluates effectiveness using mutation testing, whereas Paper B evaluates effectiveness using real bugs and notes that mutants do not necessarily represent real bugs.\", \"Paper A controls for the confounding influence of test suite size (number of test cases), whereas Paper B does not mention controlling for test suite size.\", \"Paper A examines five Java systems with statement, decision, and modified condition coverage, whereas Paper B uses Randoop on two systems (Apache HTTPClient and Mozilla Rhino) with statement and branch coverage.\"]}, \"conflicting_claim\": \"The papers disagree on how strongly code coverage correlates with test suite fault-detection effectiveness and whether coverage is a good indicator of test suite effectiveness.\", \"conflict_type\": \"methodological_disagreement\", \"explanation\": \"Both papers study the correlation between code coverage and test suite effectiveness in large systems, but they use substantially different experimental setups and fault models. Paper A measures effectiveness using mutation testing and controls for test suite size, finding only a low to moderate correlation and concluding coverage is a poor indicator of effectiveness. In contrast, Paper B explicitly rejects mutants in favor of real bugs, uses Randoop-generated suites across two systems without controlling for test suite size, and finds moderate to strong statistically significant correlations.\"}"
+}

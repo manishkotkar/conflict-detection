@@ -1,0 +1,15 @@
+{
+  "pair_id": "kotkar-pair1",
+  "strategy": "zero_shot",
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "timestamp": "2026-12-06T22:02:28+00:00",
+  "valid": true,
+  "errors": [],
+  "output": {
+    "conflicting_claim": "The papers disagree on whether code coverage is strongly correlated with and serves as a reliable indicator of test suite fault-detection effectiveness in large software systems.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A evaluates test suite effectiveness using mutation testing while controlling for test suite size, finding only a low to moderate correlation and concluding that coverage is not a good indicator of effectiveness. In contrast, Paper B explicitly critiques the use of artificially seeded mutants as unrepresentative of real bugs and instead evaluates test suites generated with Randoop against real bugs in two large systems without controlling for suite size, finding a statistically significant moderate to strong correlation. Thus, the different experimental setups—mutants and size control versus real bugs—lead to differing conclusions about the strength and utility of code coverage."
+  },
+  "raw_response": "{\"conflicting_claim\": \"The papers disagree on whether code coverage is strongly correlated with and serves as a reliable indicator of test suite fault-detection effectiveness in large software systems.\", \"conflict_type\": \"methodological_disagreement\", \"explanation\": \"Paper A evaluates test suite effectiveness using mutation testing while controlling for test suite size, finding only a low to moderate correlation and concluding that coverage is not a good indicator of effectiveness. In contrast, Paper B explicitly critiques the use of artificially seeded mutants as unrepresentative of real bugs and instead evaluates test suites generated with Randoop against real bugs in two large systems without controlling for suite size, finding a statistically significant moderate to strong correlation. Thus, the different experimental setups—mutants and size control versus real bugs—lead to differing conclusions about the strength and utility of code coverage.\"}"
+}

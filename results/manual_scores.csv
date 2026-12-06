@@ -1,0 +1,10 @@
+pair_id,strategy,predicted_type,gold_type,type_correct,claim_match,explanation_score,notes
+kotkar-pair1,zero_shot,methodological_disagreement,definition_scope_mismatch,partial,yes,4,Finds mutants vs real bugs and size control; treats it as a genuine disagreement and misses that B matches A's own size-ignored correlation.
+kotkar-pair2,zero_shot,replication_failure,replication_failure,yes,yes,4,"Correct; cannot name the causes (duplicates, mislabelled bugs, multiple testing) because the abstracts only say 'flaws'."
+kotkar-pair3,zero_shot,contradictory_results,contradictory_results,yes,yes,4,Opposite results plus a note on task and population differences; no mention that B itself explains the gap.
+kotkar-pair1,few_shot,methodological_disagreement,definition_scope_mismatch,partial,yes,4,Same as zero-shot; worked example pulls it toward methodological_disagreement.
+kotkar-pair2,few_shot,replication_failure,replication_failure,yes,yes,4,Correct; same missing causes as zero-shot.
+kotkar-pair3,few_shot,contradictory_results,contradictory_results,yes,yes,3,Reports the two numbers but barely explains why the settings differ.
+kotkar-pair1,structured,methodological_disagreement,definition_scope_mismatch,partial,yes,4,Lists both differences in key_differences but still sets same_question=true and picks methodological_disagreement.
+kotkar-pair2,structured,replication_failure,replication_failure,yes,yes,4,Correct; same missing causes.
+kotkar-pair3,structured,definition_scope_mismatch,contradictory_results,partial,yes,4,"Good analysis of setting differences, but the decision rule turns a direct contradiction into definition_scope_mismatch."

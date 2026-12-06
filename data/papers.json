@@ -1,0 +1,66 @@
+{
+  "kotkar-pair1": {
+    "a": {
+      "id": "inozemtseva2014",
+      "pdf": "https://cs.ubc.ca/~rtholmes/papers/icse_2014_inozemtseva.pdf",
+      "start": "The coverage of a test suite",
+      "end": [
+        "Categories and Subject Descriptors",
+        "1. INTRODUCTION"
+      ]
+    },
+    "b": {
+      "id": "kochhar2015",
+      "pdf": "https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=3974&context=sis_research",
+      "start": "During software maintenance, testing is a",
+      "end": [
+        "Index Terms",
+        "Keywords",
+        "I. INTRODUCTION",
+        "INTRODUCTION"
+      ],
+      "note": "Open copy: https://ink.library.smu.edu.sg/sis_research/2974 (CC BY-NC-ND). If the download fails, the abstract in data/texts/kochhar2015.txt was copied from IEEE Xplore 10.1109/SANER.2015.7081877."
+    }
+  },
+  "kotkar-pair2": {
+    "a": {
+      "id": "ray2014",
+      "pdf": "https://web.cs.ucdavis.edu/~filkov/papers/lang_github.pdf",
+      "start": "What is the effect of programming",
+      "end": [
+        "Categories and Subject Descriptors",
+        "1. INTRODUCTION"
+      ]
+    },
+    "b": {
+      "id": "berger2019",
+      "pdf": "https://arxiv.org/pdf/1901.10220",
+      "start": "This paper is a reproduction of",
+      "end": [
+        "CCS Concepts",
+        "Additional Key Words",
+        "ACM Reference Format",
+        "1 INTRODUCTION"
+      ]
+    }
+  },
+  "kotkar-pair3": {
+    "a": {
+      "id": "peng2023",
+      "pdf": "https://arxiv.org/pdf/2302.06590",
+      "start": "Generative AI tools hold promise to",
+      "end": [
+        "Introduction"
+      ]
+    },
+    "b": {
+      "id": "becker2025",
+      "pdf": "https://arxiv.org/pdf/2507.09089",
+      "start": "Despite widespread adoption",
+      "end": [
+        "1 Introduction",
+        "Introduction"
+      ]
+    }
+  }
+}

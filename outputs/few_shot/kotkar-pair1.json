@@ -1,0 +1,15 @@
+{
+  "pair_id": "kotkar-pair1",
+  "strategy": "few_shot",
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "timestamp": "2026-12-06T22:04:53+00:00",
+  "valid": true,
+  "errors": [],
+  "output": {
+    "conflicting_claim": "Code coverage is strongly correlated with and a reliable indicator of test suite fault-detection effectiveness in large software systems.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A measures fault detection using mutation testing and controls for test suite size, finding only a low to moderate correlation and concluding that coverage is not a good indicator of effectiveness. Paper B explicitly critiques the reliance on artificially seeded mutants as unrepresentative of real faults and instead evaluates test suites against real bugs without controlling for suite size, finding a moderate to strong correlation. Thus, differences in how fault effectiveness is measured (mutants versus real bugs) and experimental controls lead the two studies to different conclusions."
+  },
+  "raw_response": "{\n  \"conflicting_claim\": \"Code coverage is strongly correlated with and a reliable indicator of test suite fault-detection effectiveness in large software systems.\",\n  \"conflict_type\": \"methodological_disagreement\",\n  \"explanation\": \"Paper A measures fault detection using mutation testing and controls for test suite size, finding only a low to moderate correlation and concluding that coverage is not a good indicator of effectiveness. Paper B explicitly critiques the reliance on artificially seeded mutants as unrepresentative of real faults and instead evaluates test suites against real bugs without controlling for suite size, finding a moderate to strong correlation. Thus, differences in how fault effectiveness is measured (mutants versus real bugs) and experimental controls lead the two studies to different conclusions.\"\n}"
+}

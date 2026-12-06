@@ -1,0 +1,15 @@
+{
+  "pair_id": "kotkar-pair3",
+  "strategy": "zero_shot",
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "timestamp": "2026-12-06T22:02:47+00:00",
+  "valid": true,
+  "errors": [],
+  "output": {
+    "conflicting_claim": "Generative AI coding tools have opposing effects on software developer productivity, either substantially speeding up or slowing down task completion.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A reports that developers using GitHub Copilot completed a standardized JavaScript HTTP server task 55.8% faster than a control group. In contrast, Paper B finds in a randomized controlled trial that using early-2025 AI tools (such as Cursor Pro and Claude 3.5/3.7 Sonnet) increased task completion time by 19% among experienced open-source developers working on mature projects. While the studies differ in task complexity and developer familiarity with the codebase, their primary empirical findings directly oppose one another regarding whether AI assistance accelerates or hinders developer productivity."
+  },
+  "raw_response": "{\n  \"conflicting_claim\": \"Generative AI coding tools have opposing effects on software developer productivity, either substantially speeding up or slowing down task completion.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Paper A reports that developers using GitHub Copilot completed a standardized JavaScript HTTP server task 55.8% faster than a control group. In contrast, Paper B finds in a randomized controlled trial that using early-2025 AI tools (such as Cursor Pro and Claude 3.5/3.7 Sonnet) increased task completion time by 19% among experienced open-source developers working on mature projects. While the studies differ in task complexity and developer familiarity with the codebase, their primary empirical findings directly oppose one another regarding whether AI assistance accelerates or hinders developer productivity.\"\n}"
+}
